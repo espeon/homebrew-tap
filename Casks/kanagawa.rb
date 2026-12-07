@@ -1,5 +1,5 @@
 cask "kanagawa" do
-  version "0.1.0"
+  version "0.2.5"
   sha256 :no_check
 
   url "https://github.com/espeon/Kanagawa/releases/download/v#{version}/Kanagawa-#{version}-macOS.dmg"
