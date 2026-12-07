@@ -25,10 +25,8 @@ cask "kanagawa" do
   ]
 
   caveats <<~EOS
-    Kanagawa GitHub Releases are ad-hoc signed without Apple notarization.
-    If macOS Gatekeeper blocks launching it, install with:
-      brew install --cask --no-quarantine espeon/tap/kanagawa
-    or clear the quarantine attribute after installation:
+    At the moment, Kanagawa GitHub Releases are ad-hoc signed (no Apple notarization).
+    You may need to clear the quarantine attribute after installation:
       xattr -dr com.apple.quarantine /Applications/Kanagawa.app
   EOS
 end
